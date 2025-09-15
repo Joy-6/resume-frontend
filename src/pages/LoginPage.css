@@ -1,0 +1,106 @@
+.login-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 1rem;
+  min-height: calc(100vh - 150px);
+}
+.form-container {
+  background-color: rgba(255, 255, 255, 0.85); /* Made the card slightly more opaque for readability */
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 420px;
+  /* --- THE FIX: Changed global text color for the card --- */
+  color: #334155; /* Dark slate text color */
+}
+.form-title {
+  text-align: center;
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+}
+/* --- Updated Form Group Styles --- */
+.form-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  /* --- THE FIX: Changed label color --- */
+  color: #475569; /* A slightly lighter slate for labels */
+}
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background-color: rgba(255, 255, 255, 0.5);
+  /* --- THE FIX: Changed input text color --- */
+  color: #1e293b; /* Darkest slate for typed text */
+  font-size: 1rem;
+  box-sizing: border-box; 
+  transition: box-shadow 0.2s ease-in-out;
+}
+.form-group input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #c4b5fd; 
+}
+/* --- Wrapper for Password Input and Toggle Button --- */
+.password-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.password-input-wrapper input {
+  padding-right: 2.5rem;
+}
+.password-toggle-button {
+  position: absolute;
+  right: 0.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+.eye-icon {
+  width: 24px;
+  height: 24px;
+  /* --- THE FIX: Changed icon color --- */
+  color: #6c757d; /* A neutral grey for the icon */
+}
+.submit-button {
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #4f46e5;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+.submit-button:hover {
+  background-color: #4338ca;
+  transform: translateY(-2px);
+}
+/* This can remain as is */
+.error-message, .server-error {
+  color: #f87171;
+  font-size: 0.875rem;
+  padding-top: 5px;
+  min-height: 1.2em; 
+  background: none;
+}
+.error-message:empty {
+    min-height: 0;
+    padding-top: 0;
+}
+

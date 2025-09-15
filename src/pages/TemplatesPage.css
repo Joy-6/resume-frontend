@@ -1,0 +1,91 @@
+.templates-page-container {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.templates-content {
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+}
+
+.templates-content h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: #fff; /* Title remains white against the dark background */
+}
+
+.templates-content p {
+  font-size: 1.1rem;
+  color: #e2e8f0; /* Subtitle is also light */
+  margin-bottom: 4rem;
+}
+
+.template-cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2.5rem;
+}
+
+/* --- THE FIX: Updated to match the Login form's card style --- */
+.template-card {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.template-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.template-card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.4s ease;
+  /* Add a subtle blend mode for better text visibility on the image placeholder */
+  mix-blend-mode: multiply;
+  filter: brightness(1.1);
+}
+
+.template-card:hover img {
+  transform: scale(1.05);
+}
+
+.template-name {
+  padding: 1.25rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+  /* --- THE FIX: Explicitly set dark text color for readability --- */
+  color: #334155;
+}
+
+.template-card.selected {
+  box-shadow: 0 0 0 4px #4f46e5;
+}
+
+.server-message {
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #4f46e5;
+  font-weight: 500;
+  font-size: 1rem;
+  animation: fadeIn 0.5s ease-out;
+  display: inline-block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
